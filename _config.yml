@@ -1,0 +1,7 @@
+# Draft site. Keep the repository README, licence notes and change records off the published site.
+exclude:
+  - README.md
+  - COMMERCIAL.md
+  - LICENSE
+  - DATA-LICENSE
+  - changes/
