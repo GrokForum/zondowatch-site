@@ -85,6 +85,8 @@ jobs:
               img = [d for d in csp.split(";") if d.strip().startswith("img-src")]
               if not img or "https://grokforum.goatcounter.com" not in img[0].split():
                   errors.append(f"{rel}: img-src does not allow the counter host")
+              if len(img) != 1 or set(img[0].split()[1:]) - {"'self'", "https://grokforum.goatcounter.com"}:
+                  errors.append(f"{rel}: img-src allows a source that is not permitted")
           priv = (root / "privacy" / "index.html").read_bytes()
           start = priv.find(block_marker)
           end = priv.find(b"</section>", start)
