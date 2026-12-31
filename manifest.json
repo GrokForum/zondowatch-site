@@ -1,0 +1,46 @@
+{
+  "schema": "zondowatch.manifest/v1",
+  "name": "ZondoWatch SA",
+  "status": "DRAFT",
+  "indexable": false,
+  "data_as_of": "2026-12-29",
+  "methodology_url": "/method/",
+  "privacy_url": "/privacy/",
+  "licence_code": "AGPL-3.0",
+  "licence_data": "CC BY-SA 4.0",
+  "contact": "privacy@grokforum.site",
+  "pages": [
+    "/",
+    "/recommendations/",
+    "/reforms/",
+    "/cases/",
+    "/recoveries/",
+    "/reviews/",
+    "/method/",
+    "/privacy/",
+    "/corrections/"
+  ],
+  "site_id": "zondowatch",
+  "inputs": [
+    {
+      "path": "data/recommendations_actions.csv",
+      "sha256": "403ac38584896a5b9bd632e54d5028fda7d51c7bc1257ef31d23f556cc5b9f54"
+    },
+    {
+      "path": "data/reforms.csv",
+      "sha256": "100e0d96d705229fa1c679240f6eaf32afeae3d29509b93a74b490f8254e222d"
+    },
+    {
+      "path": "data/cases.csv",
+      "sha256": "194e6625b68a32787fe34e8a6a5adf21d0ea4133d4a03b6e9ee9e8ccfed3fea0"
+    },
+    {
+      "path": "data/recoveries.csv",
+      "sha256": "5e3d7da8741fa47eab6fdb955f24fce91255ad9878443edc15e40ea99bfae817"
+    },
+    {
+      "path": "data/reviews.csv",
+      "sha256": "c79740697c6f32517af3cd4216dea9132b525c7a5310f28bb098d4a2b8b10cf1"
+    }
+  ]
+}

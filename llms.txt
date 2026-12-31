@@ -1,0 +1,22 @@
+# ZondoWatch SA
+
+> Draft record of what happened after the Judicial Commission of Inquiry into Allegations of State Capture: the President's response and its actions, legislative reforms, criminal matters, asset recoveries, and court reviews of the Commission's findings. Commission findings are not criminal convictions.
+
+- Status: DRAFT (not indexed; robots.txt Disallow: /; noindex, nofollow)
+- Licence: Software: AGPL-3.0. Data and text: CC BY-SA 4.0. Official and third-party source material remains under its own terms.
+- Static HTML with no scripts. Findings are subject to the source data (E&OE).
+- Data as of: 2026-12-29
+- Contact: privacy@grokforum.site
+
+## Pages
+
+- Home: https://zondowatch.grokforum.site/
+- Recommendations and actions: https://zondowatch.grokforum.site/recommendations/
+- Reforms: https://zondowatch.grokforum.site/reforms/
+- Cases: https://zondowatch.grokforum.site/cases/
+- Recoveries: https://zondowatch.grokforum.site/recoveries/
+- Reviews: https://zondowatch.grokforum.site/reviews/
+- Method: https://zondowatch.grokforum.site/method/
+- Privacy: https://zondowatch.grokforum.site/privacy/
+- Corrections: https://zondowatch.grokforum.site/corrections/
+- Sitemap: https://zondowatch.grokforum.site/sitemap.xml

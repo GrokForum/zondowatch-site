@@ -76,7 +76,7 @@ jobs:
                   errors.append(f"{rel}: findings notice missing")
               if "<script" in t.lower():
                   errors.append(f"{rel}: script not permitted")
-              path = "/zondowatch/" if rel == "index.html" else "/zondowatch/" + rel[: -len("index.html")]
+              path = "/zondowatch/" if rel == "index.html" else ("/zondowatch/404/" if rel == "404.html" else "/zondowatch/" + rel[: -len("index.html")])
               want = f'<img src="https://grokforum.goatcounter.com/count?p={path}" alt="" width="1" height="1">'
               if t.count(want) != 1 or t.count("/count?p=") != 1:
                   errors.append(f"{rel}: counter pixel missing or wrong")
@@ -85,6 +85,8 @@ jobs:
               img = [d for d in csp.split(";") if d.strip().startswith("img-src")]
               if not img or "https://grokforum.goatcounter.com" not in img[0].split():
                   errors.append(f"{rel}: img-src does not allow the counter host")
+              if len(img) != 1 or set(img[0].split()[1:]) - {"'self'", "https://grokforum.goatcounter.com"}:
+                  errors.append(f"{rel}: img-src allows a source that is not permitted")
           priv = (root / "privacy" / "index.html").read_bytes()
           start = priv.find(block_marker)
           end = priv.find(b"</section>", start)
